@@ -23,4 +23,3 @@
 5|kerdes|A|B|C|D|Helyes válasz
 5|kerdes|A|B|C|D|Helyes válasz
 5|kerdes|A|B|C|D|Helyes válasz
-5|kerdes|A|B|C|D|Helyes válasz
